@@ -1,0 +1,10 @@
+orden_id,pozo_id,tipo,fecha_programada,fecha_cierre,costo_estimado_mxn
+OM01,P01,Preventiva,2026-02-10,2026-02-09,12000
+OM02,P01,Correctiva,2026-02-15,,25000
+OM03,P01,Correctiva,2026-03-06,,17000
+OM04,P02,Correctiva,2026-03-01,,18000
+OM05,P02,Preventiva,2026-02-23,2026-02-24,9000
+OM06,P03,Preventiva,2026-03-02,,8000
+OM07,P03,Correctiva,2026-02-01,2026-02-01,16000
+OM08,P04,Correctiva,2026-02-15,2026-02-20,19000
+OM09,P03,Preventiva,2026-02-14,2026-02-14,20000
